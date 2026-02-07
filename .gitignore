@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.env
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+collect_output.txt
+
+# IDE and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.bin
+*.sqlite3

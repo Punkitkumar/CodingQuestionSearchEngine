@@ -1,0 +1,42 @@
+[
+  {
+    "id": "LC141",
+    "title": "Linked List Cycle",
+    "description": "Given the head of a linked list, determine if it has a cycle in the list. A cycle exists if any node in the list can be reached again.",
+    "link": "https://leetcode.com/problems/linked-list-cycle/",
+    "difficulty": "Easy",
+    "tags": ["linked-list", "two-pointers", "cycle-detection"]
+  },
+  {
+    "id": "LC202",
+    "title": "Happy Number",
+    "description": "Write an algorithm to determine if a number n is happy. Repeatedly replace n by sum of squares of its digits until reaching 1 or an infinite cycle.",
+    "link": "https://leetcode.com/problems/happy-number/",
+    "difficulty": "Easy",
+    "tags": ["math", "cycle-detection", "hashset"]
+  },
+  {
+    "id": "LC142",
+    "title": "Linked List Cycle II",
+    "description": "Given a linked list with a cycle, return the node where the cycle begins. If there is no cycle, return null.",
+    "link": "https://leetcode.com/problems/linked-list-cycle-ii/",
+    "difficulty": "Medium",
+    "tags": ["linked-list", "floyd-cycle", "two-pointers"]
+  },
+  {
+    "id": "LC1",
+    "title": "Two Sum",
+    "description": "Given an array of integers nums and an integer target, return the indices of two numbers that add up to target. You may assume each input has exactly one solution.",
+    "link": "https://leetcode.com/problems/two-sum/",
+    "difficulty": "Easy",
+    "tags": ["array", "hashmap", "two-pointers"]
+  },
+  {
+    "id": "LC2",
+    "title": "Add Two Numbers",
+    "description": "You are given two non-empty linked lists representing two non-negative integers. Add the two numbers and return the sum as a linked list.",
+    "link": "https://leetcode.com/problems/add-two-numbers/",
+    "difficulty": "Medium",
+    "tags": ["linked-list", "math", "recursion"]
+  }
+]
